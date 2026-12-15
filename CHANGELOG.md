@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.17.1](https://github.com/pilef-co/bqto/compare/v0.17.0...v0.17.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** build with Go 1.27.5 and golang.org/x/net v0.64.0 ([#22](https://github.com/pilef-co/bqto/issues/22)) ([daa29a4](https://github.com/pilef-co/bqto/commit/daa29a4778553f01bd38f2fca5714bdeb4569475))
+
 ## [0.17.0](https://github.com/pilef-co/bqto/compare/v0.16.0...v0.17.0) (2026-11-24)
 
 
