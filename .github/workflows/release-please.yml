@@ -38,7 +38,7 @@ jobs:
           permission-issues: write
           permission-pull-requests: write
       - id: release
-        uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
+        uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
         with:
           token: ${{ steps.app.outputs.token || github.token }}
 
@@ -55,7 +55,7 @@ jobs:
           ref: refs/tags/${{ inputs.tag || needs.release-please.outputs.tag_name }}
           fetch-depth: 0
           persist-credentials: false
-      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
           install_args: go goreleaser
           cache: false
